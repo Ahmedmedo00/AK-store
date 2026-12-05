@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AK Store</title>
+    <link rel="stylesheet" href="stel.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+<body>
+    <nav>
+        <div id="bar">
+            <h1><span>AK</span> Store</h1>
+            <div id="icon">
+                <a href="#" id="btn_home">
+                    <i class="fa-sharp fa-solid fa-home"></i>
+                    <p> Home</p>
+                </a>
+                <a href="#" id="btn_carty" onclick="get_pro_cart()">
+                    <i class="fa-sharp fa-solid fa-cart-shopping"></i>
+                    <p> Cart</p>
+                </a>
+                <a href="#" onclick="get_pro()" id="btn_fav">
+                    <i class="fa-sharp fa-solid fa-heart"></i>
+                    <p> Favorites</p>
+                </a>
+                <a href="#" id="btn_log">
+                    <i class="fas fa-user"></i>
+                    <p> Log in</p>
+                </a>
+            </div>
+
+
+            
+        </div>
+        
+        <input onkeyup="to_search()"  type="search" id="search" placeholder="search">
+
+        
+
+        <div id="catogare">
+            <i id="right" class="fa-solid fa-circle-right"></i>
+            <i id="left" class="fa-solid fa-circle-left"></i>
+            <table>
+
+                
+                <tr >
+                    <th value="" onclick="catogarey(this)">
+                        <i class="fa-solid fa-border-all"></i>
+                        All
+                    </th>
+                    <th value="beauty" onclick="catogarey(this)">
+                        <i class="fa-solid fa-spa"></i>
+                        beauty</th>
+                    <th value="fragrances"  onclick="catogarey(this)">
+                        <i class="fa-solid fa-spray-can-sparkles"></i>
+                        fragrances</th>
+                    <th value="furniture"  onclick="catogarey(this)">
+                        <i class="fa-solid fa-couch"></i>
+                        furniture</th>
+                    <th value="groceries"  onclick="catogarey(this)">
+                        <i class="fa-solid fa-basket-shopping"></i>
+                        groceries</th>
+                    <th value="skin-care"  onclick="catogarey(this)">
+                        <i class="fa-solid fa-droplet"></i>
+                        skin-care</th>
+                    <th value="home-decoration"  onclick="catogarey(this)">
+                        <i class="fa-solid fa-paint-roller"></i>
+                        home-decoration</th>
+                    <th value="kitchen-accessories"  onclick="catogarey(this)">
+                        <i class="fa-solid fa-sink"></i>
+                        kitchen-accessories</th>
+                    <th value="mens-shirts"  onclick="catogarey(this)">
+                        <i class="fa-sharp fa-solid fa-shirt"></i>
+                        mens-shirts</th>
+                    <th value="mens-shoes"  onclick="catogarey(this)">
+                        <i class="fa-solid fa-shoe-prints"></i>
+                        mens-shoes</th>
+                    <th value="mens-watches"  onclick="catogarey(this)">
+                        <i class="fa-solid fa-clock"></i>
+                        mens-watches</th>
+                    <th value="mobile-accessories"  onclick="catogarey(this)">
+                        <i class="fa-sharp fa-solid fa-mobile"></i>
+                        mobile-accessories</th>
+                    <th value="motorcycle"  onclick="catogarey(this)">
+                        <i class="fa-solid fa-motorcycle"></i>
+                        motorcycle</th>
+                    <th value="smartphones"  onclick="catogarey(this)">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                        smartphones</th>
+                    <th value="sunglasses"  onclick="catogarey(this)">
+                        <i class="fa-solid fa-glasses"></i>
+                        sunglasses</th>
+                    <th value="tablets"  onclick="catogarey(this)">
+                        <i class="fa-solid fa-tablet-screen-button"></i>
+                        tablets</th>
+                    <th value="tops"  onclick="catogarey(this)">
+                        <i class="fa-solid fa-star"></i>
+                        tops</th>
+                    <th value="womens-dresses"  onclick="catogarey(this)">
+                        <i class="fa-solid fa-person-dress"></i>
+                        womens-dresses</th>
+                    <th value="womens-shoes"  onclick="catogarey(this)">
+                        <i class="fa-solid fa-shoe-prints"></i>
+                        womens-shoes</th>
+                        
+                    <th value="womens-watches"  onclick="catogarey(this)">
+                        <i class="fa-solid fa-clock"></i>
+                        womens-watches</th>
+                    
+                </tr>
+            </table>
+        </div>
+    </nav>
+
+    <div id="header">
+            <h2>Popular products
+                <i class="fas fa-star"></i>
+            </h2> 
+            <span id="dis_more">Discover More</span>
+        </div>
+
+    <main id="show">
+
+
+        
+    </main>
+
+
+    <div id="show_fav">
+
+        <div id="no_elmint">
+            <h1>No Elment was added to Favorites list yet</h1>
+        </div>
+    </div>
+
+        
+
+    
+
+<div id="notf_fav">
+    <p>the prodectes was added scusesfull
+        <i class="fa-solid fa-check-circle"></i>
+    </p>
+
+</div>
+
+
+<div id="del_fav">
+    <p>Do you want to delet this item
+        <i class="fa-solid fa-trash-can"></i>
+    </p>
+    <button onclick="are_delet()" id="yes">Yes</button>
+    <button onclick="cancel_delet()" id="no" >No</button>
+
+</div>
+
+
+<div id="are_added">
+    <p>This product has already been added before
+        <i class="fa-solid fa-triangle-exclamation"></i>
+    </p>
+
+</div>
+
+<div id="show_cart">
+    
+</div>
+
+
+
+
+
+<div id="show_info_pr">
+
+    
+
+</div>
+
+
+<div id="log_in">
+    <div>
+        <button id="login_up">Login</button>
+        <button id="create_up">Create Acount</button> 
+
+    </div>
+    <form action="" id="form_log">
+        <input type="text" name="" id="first_name" placeholder="First name" required>
+        <input type="text" name="" id="last_name" placeholder="last name" required>
+        <input type="email" name="" id="" placeholder="your email" required>
+        <input type="password" name="" id="" placeholder="your password" required minlength="8">
+        <input type="password" name="" id="con_pas" placeholder="Confirmation password" required minlength="8">
+        <input type="tel" name="" id="tel_phone" placeholder="your phone" required>
+        <input type="number" name="" id="you_age" placeholder="your age" required>
+    </form>
+    <span id="sp_log">Creat</span>
+</div>
+
+
+
+
+
+
+
+    <script src="scrept.js"></script>
+</body>
+</html>
