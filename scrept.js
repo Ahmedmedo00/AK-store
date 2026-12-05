@@ -25,6 +25,7 @@ let first_name = document.getElementById("first_name")
 let last_name = document.getElementById("last_name")
 let tel_phone = document.getElementById("tel_phone")
 let you_age = document.getElementById("you_age")
+let nav = document.getElementById("nav")
 
 
 let limit = 30;
@@ -562,7 +563,7 @@ async function show_info(th){
         `
         show_info_pr.style.display="block"
         show.style.display="none"
-       
+        nav.style.display="none"
         
 
 
@@ -576,6 +577,8 @@ function can_det(){
     let cancel =document.getElementById("cancel")
     show_info_pr.style.display="none"
     show.style.display=""
+    nav.style.display=""
+    
 }
 
 let cart_list =JSON.parse(localStorage.getItem("cart_list"))||[]
