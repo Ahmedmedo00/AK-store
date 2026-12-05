@@ -730,7 +730,7 @@ async function buy_pro(th){
         Product: ${Product}
         Price: $${Price}
         Quantity: 1`;
-    let waUrl = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+    let waUrl = `whatsapp://send?phone=${phone}&text=${encodeURIComponent(message)}`;
     window.location.href = waUrl;
 }
 
